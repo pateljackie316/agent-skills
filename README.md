@@ -9,6 +9,7 @@ Each skill lives in its own folder with a `SKILL.md` you can drop into an agent 
 | Day | Skill | What it does |
 | --- | --- | --- |
 | 2026-12-28 | [rewrite-keep-numbers](rewrite-keep-numbers/SKILL.md) | Rewrite/compress Chinese office text without losing a single number, date, percentage, or comparison baseline. |
+| 2026-12-29 | [external-code-audit](external-code-audit/SKILL.md) | Audit external code or a third-party skill in isolation — static read, pinned commit, SHA-256 list — then install only the locked, narrowed version. |
 
 ## How this repo is maintained
 

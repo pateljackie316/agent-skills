@@ -19,6 +19,7 @@ description: Write a technical handoff for another implementing agent as officia
 - Label the provenance of every claim: official, measured, official-and-unmeasured, or unproven. Keep unproven claims in their own section instead of blending them into the parameters.
 - Leave out architecture, scheduling, rate-limit design, configuration recommendations, failover plans, checklists, rollback plans, and compliance or risk sections unless they were asked for.
 - Leave secret values out of the document. Describe only the credential type and where it is created.
+- One exception to leaving things out: limits involving credentials, payment, irreversible actions, or compliance red lines are parameter facts, not design guidance. State them even when they were not asked for — omitting them does not keep the document clean, it makes it unsafe to implement from.
 
 ## Check absence claims before writing them
 

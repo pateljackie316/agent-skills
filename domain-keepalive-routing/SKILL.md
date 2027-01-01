@@ -27,6 +27,7 @@ description: Route a domain to a parked or health-checked page by verifying host
 - Give the smallest flow that closes the check, with one domain per site or repository where the host allows only one custom domain, and say plainly whether one account can hold many such sites without affecting each other.
 - Read current record values such as apex A addresses from the official docs at handoff time instead of recalling them, and tell the user to remove conflicting apex records before adding the new ones.
 - Keep parked-page content generic and identical across domains when only a health check matters, and put the domain-specific value only where the host requires it, such as the custom-domain setting itself.
+- Before serving identical content across many domains, confirm the registrar's or checker's rules allow it, because bulk identical parked pages can be judged non-compliant bulk parking.
 - State which steps the user does by hand when you cannot reach that account, and do not offer to do them in an account you have no access to.
 - Write the acceptance test into any prompt for another agent, naming the exact hostname and scheme that must return 200 from outside.
 

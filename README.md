@@ -15,6 +15,7 @@ agent that reads skill files, or just read as a checklist.
 | 2026-12-30 | [dedicated-account-browser-profile](dedicated-account-browser-profile/SKILL.md) | Keep a secondary account signed in across agent browser tasks: dedicated named profile, exit check before sign-in, reuse the stored session. |
 | 2026-12-31 | [documents-agent-handoff-parameters](documents-agent-handoff-parameters/SKILL.md) | Write a technical handoff for another implementing agent as official parameters and measured data only — provenance-labelled, unproven claims separate, no design guidance. |
 | 2027-01-01 | [domain-keepalive-routing](domain-keepalive-routing/SKILL.md) | Route a domain to a parked or health-checked page: verify hostname, certificate, and account-scope constraints before handing over manual DNS steps, accept only on the real domain. |
+| 2027-01-02 | [long-run-checkpointing](long-run-checkpointing/SKILL.md) | Checkpoint a long delegated run stage by stage — write back and read back each stage so a mid-run kill loses at most one stage. |
 
 ## How this repo is maintained
 
